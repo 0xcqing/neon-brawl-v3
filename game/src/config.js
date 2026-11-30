@@ -1,0 +1,17 @@
+export const CANVAS_W = 960;
+export const CANVAS_H = 540;
+export const GROUND_Y = 480;
+export const GRAVITY = 0.8;
+export const JUMP_V = -15;
+export const MOVE_SPEED = 4;
+export const PUNCH_RANGE = 60;
+export const KICK_RANGE = 90;
+export const PUNCH_DMG = 15;
+export const KICK_DMG = 20;
+export const PUNCH_CD = 200;
+export const KICK_CD = 400;
+export const FIGHTER_W = 40;
+export const FIGHTER_H = 80;
+export const BLOCK_REDUCE = 0.5;
+export const ROUND_TIME = 60;
+export const MAX_ROUNDS = 3;
